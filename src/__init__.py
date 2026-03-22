@@ -1,0 +1,1 @@
+"""NIDS Workshop package."""

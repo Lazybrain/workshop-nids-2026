@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Models — generated artifacts, not tracked
+models/*.pkl
+models/*.pt
+models/*.npy
+models/*.json
+!models/.gitkeep
+
+# Data — download separately (see data/README_data.md)
+data/*.csv
+data/*.parquet
+data/*.pcap
+!data/.gitkeep
+
+# Predictions output
+predictions.csv
+*.predictions.csv
+
+# Logs & runs
+*.log
+mlruns/
+runs/
+lightning_logs/
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

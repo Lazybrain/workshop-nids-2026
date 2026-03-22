@@ -1,0 +1,15 @@
+-r requirements.txt
+
+# Notebook
+jupyter>=1.0.0
+jupyterlab>=4.0.0
+ipywidgets>=8.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+httpx>=0.25.0          # for FastAPI test client
+
+# Code quality
+black>=23.0.0
+ruff>=0.1.0
