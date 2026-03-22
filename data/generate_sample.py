@@ -60,7 +60,7 @@ def generate(n: int = 50_000, seed: int = 42) -> pd.DataFrame:
 
     X, y = make_classification(
         n_samples=n,
-        n_features=78,
+        n_features=len(FEATURE_NAMES),
         n_informative=22,
         n_redundant=12,
         n_clusters_per_class=3,
