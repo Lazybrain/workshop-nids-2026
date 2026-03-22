@@ -70,7 +70,7 @@ def generate(n: int = 50_000, seed: int = 42) -> pd.DataFrame:
     )
 
     # Make features non-negative (network statistics are always ≥ 0)
-    X = np.abs(X) * rng.uniform(0.5, 120.0, size=(1, 78))
+    X = np.abs(X) * rng.uniform(0.5, 120.0, size=(1, len(FEATURE_NAMES)))
 
     df = pd.DataFrame(X, columns=FEATURE_NAMES)
 
